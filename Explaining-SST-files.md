@@ -38,7 +38,7 @@ Anything that starts with GMK defines a gimmick, the suffix corresponds to eithe
 
 ### KUIDX
 
-List stage area codes with a prefix KU_ to make the accessibly with indicies. Swapping the order here would swap one area with another.
+List stage area codes with a prefix KU_ to make them accessible with indicies. Swapping the order here would swap one area with another.
 
 ### KUINF
 
@@ -47,6 +47,10 @@ Some information about the specific area, mainly related to physics.
 ### DRAWD
 
 This sets the draw distance and there's also a flag you can set here to mirror the stage.
+
+### LNEWARP
+
+Defines which area(s) to load when going through specific lanes. Up to 4 areas can be loaded at once and they are referenced by indicies.
 
 ### EVENT
 
