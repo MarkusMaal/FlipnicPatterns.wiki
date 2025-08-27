@@ -1,2 +1,0 @@
---------------------------------------
-Flipnic Extraction Project
