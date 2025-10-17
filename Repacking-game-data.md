@@ -3,6 +3,7 @@ Repacking is considered an advanced operation and there are several things to ke
 * This guide assumes you have already extracted the game data. If that is not the case, check the [Extracting game data](https://github.com/MarkusMaal/FlipnicPatterns/wiki/Extracting-game-data) page
 * You should use smaller or equal sized files whenever possible for maximum stability
 * If a file is in a subfolder and it's in the "large-buffer area", the maximum file size is 512kiB (e.g. the .BD files and mission .TM2 files)
+* Regular files inside subfolders cannot be resized (for now)
 * The following tools are required: [FlipnicFileTools](https://github.com/MarkusMaal/FlipnicFileTools) (version 2.1 or later) and [FlipnicBinExtractor](https://github.com/MarkusMaal/FlipnicBinExtractor) (the latter is needed if you want to insert new files to or remove files from STR.BIN or TUTO.BIN)
 * If you are resizing the .ISO file (only needed when you replace a file with a bigger one), you are going to need 5.4GiB of available RAM, this is a limitation of [Ps2IsoTools](https://github.com/Finzenku/Ps2IsoTools), which FFT depends on. If you are just replacing it with a file that has the same size (or is smaller), this is not a requirement.
 
@@ -22,7 +23,7 @@ Find the file you want to replace. Copy the value in Path column, that is going 
 
 Now find the file you want it to be replaced with, copy its full file path, that will be the "Replacement file" value.
 
-To repack the .BIN file, use this command, replacing anything between arrow paranthesis with values from earlier:
+To repack the .BIN file, use this command, replacing arrow paranthesis and anything inside them with values from earlier:
 
 `FlipnicFileTool --replace-file <TOC entry> --input <Replacement file> --output <Container file>`
 
