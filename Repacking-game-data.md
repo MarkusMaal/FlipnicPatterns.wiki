@@ -31,6 +31,8 @@ To repack the .BIN file, use this command, replacing arrow paranthesis and anyth
 
 If the replacement file is the same size or smaller, the repacking will immediately begin and you'll be notified whenever the operation is complete. If the replacement file is bigger, a warning is displayed. Press "Y" if you are sure and want to continue (keeping in mind it's a risky operation).
 
+<img width="729" height="75" alt="A message that is displayed when the repacking is successful" src="https://github.com/user-attachments/assets/51629555-fafe-465b-945d-cd590e982bfd" />
+
 ## Creating a simple .BIN file from scratch
 
 In case you want to add or remove files from a container, this is what you want to do. Note that subfolders are NOT supported yet, only large buffer root directory files are supported (i.e. STR.BIN and TUTO.BIN). FlipnicBinExtractor is required in this case.
