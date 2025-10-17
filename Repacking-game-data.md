@@ -9,7 +9,9 @@ Repacking is considered an advanced operation and there are several things to ke
 
 ## Identifying large-buffer subdirectory files
 
-These files are special, because technically they are inside a folder, but they are still read with a large buffer, like files outside of folders. These can be easily identified if you open the .BIN file inside the hex editor. Look for all entries between "*Begin of CD Data" and "*End of CD Data". Any entry, which has a name that contains a backslash (\\), but doesn't end with it is inside a subdirectory and in the large buffer area.
+These files are special, because technically they are inside a folder, but they are still read with a large buffer, like files outside of folders. These can be easily identified if you open the .BIN file inside the hex editor. Look for all entries between "*Top Of CD Data" and "*End Of CD Data". Any entry, which has a name that contains a backslash (\\), but doesn't end with it is inside a subdirectory and in the large buffer area.
+
+<img width="554" height="496" alt="Section of TOC for RES.BIN with aliased file names highlighted with a red border" src="https://github.com/user-attachments/assets/68c61958-a770-4426-8188-326cdeebbcda" />
 
 **Optional**: If you are using ImHex, you may want to use this [pattern file](https://raw.githubusercontent.com/MarkusMaal/FlipnicPatterns/refs/heads/main/patterns/binfile.hexpat) to highlight file entries.
 
